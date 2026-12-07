@@ -169,7 +169,7 @@ h3 { font-size: 1.2rem; margin: 0 0 6px; font-weight: 800; letter-spacing: -0.01
 /* Works with */
 .apps { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
 .app { display: flex; gap: 18px; align-items: flex-start; }
-.app img { width: 64px; height: 64px; flex: none; }
+.app img { width: 77px; height: 77px; flex: none; }
 .app p { margin: 0; color: var(--muted); }
 
 /* Join */
