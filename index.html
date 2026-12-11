@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PrivateSecretary: a private AI secretary for your email, tasks and bills</title>
-<meta name="description" content="PrivateSecretary reads your email every few minutes and keeps track of what needs doing: tasks, bills, appointments and reminders. Everything stays on your own PC. Free with InCloseMail and DesktopWiki. From EmuKey.">
+<title>PrivateSecretary: Private AI Email Assistant for Windows</title>
+<meta name="description" content="Free AI email assistant for Windows. Turns Microsoft 365 and Outlook.com mail into tasks, bills and calendar entries, on your own PC, with optional local AI.">
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <meta name="theme-color" content="#F1D592">
-<meta property="og:title" content="PrivateSecretary">
+<meta property="og:title" content="PrivateSecretary: Private AI Email Assistant for Windows">
 <meta property="og:description" content="A private AI secretary that reads your email and keeps track of your tasks, bills and appointments, on your own PC. Free with InCloseMail and DesktopWiki. From EmuKey.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PrivateSecretary">
@@ -32,26 +32,45 @@
 </script>
 <link rel="preload" href="/assets/fonts/hanken-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
+[
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "PrivateSecretary",
+  "url": "https://privatesecretary.app/"
+},
 {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
   "name": "PrivateSecretary",
   "url": "https://privatesecretary.app/",
   "image": "https://privatesecretary.app/assets/icon-320.png",
-  "operatingSystem": "Windows",
+  "operatingSystem": "Windows 10, Windows 11",
   "applicationCategory": "BusinessApplication",
+  "softwareRequirements": "InCloseMail and DesktopWiki",
+  "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-  "description": "A private AI secretary that reads your email and keeps track of your tasks, bills, appointments and reminders, on your own PC.",
-  "publisher": { "@type": "Organization", "name": "EmuKey LLC", "url": "https://emukey.com/" }
+  "description": "A private AI email assistant for Windows that turns Microsoft 365 and Outlook.com mail into tasks, bills, appointments and reminders, on your own PC.",
+  "publisher": {
+    "@type": "Organization",
+    "name": "EmuKey LLC",
+    "url": "https://emukey.com/",
+    "logo": "https://emukey.com/assets/emukey-logo.png",
+    "email": "support@emukey.com",
+    "address": { "@type": "PostalAddress", "addressRegion": "WI", "addressCountry": "US" },
+    "sameAs": ["https://emukey.com/", "https://inclosemail.com/", "https://desktopwiki.com/"]
+  }
 }
+]
 </script>
-<link rel="stylesheet" href="/styles.css?v=20261207">
+<link rel="stylesheet" href="/styles.css?v=20261211">
 <script src="/theme.js?v=20261207" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <header class="site wrap">
-  <a class="brand" href="/" aria-label="PrivateSecretary home"><img src="/assets/icon-192.png" alt="" width="34" height="34"><span class="brand-name">PrivateSecretary</span></a>
+  <a class="brand" href="/" aria-label="PrivateSecretary home"><img src="/assets/icon-68.webp" alt="" width="34" height="34"><span class="brand-name">PrivateSecretary</span></a>
   <nav class="site" aria-label="Main">
     <a href="#how" class="opt">How it works</a>
     <a href="#privacy">Privacy</a>
@@ -65,12 +84,13 @@
   </div>
 </header>
 
-<main>
+<main id="main">
   <div class="hero wrap">
-    <img class="logo" src="/assets/icon-320.png" alt="PrivateSecretary logo" width="160" height="160">
+    <img class="logo" src="/assets/icon-320.webp" alt="PrivateSecretary logo" width="160" height="160" fetchpriority="high">
     <span class="badge">Now in beta</span>
-    <h1>A private secretary that reads your mail and keeps you on track.</h1>
+    <h1>A private AI secretary that reads your email and keeps you on track.</h1>
     <p class="lede">Every few minutes, PrivateSecretary reads your new email, picks out what needs doing, and keeps track of it for you: tasks, bills, appointments and reminders. It all stays on your own PC.</p>
+    <p class="reqs">For Windows 10 and 11 &middot; Works with Microsoft 365 and Outlook.com &middot; Free</p>
     <div class="cta">
       <a class="btn primary" href="#get">Get it free</a>
       <a class="btn ghost" href="#how">See how it works</a>
@@ -189,13 +209,28 @@
       <h2>Powered by two EmuKey apps.</h2>
       <div class="apps" style="margin-top:28px">
         <div class="app">
-          <a href="https://inclosemail.com" target="_blank" rel="noopener"><img src="/assets/inclosemail-icon.png?v=3" alt="InCloseMail" width="77" height="77"></a>
-          <div><h3><a href="https://inclosemail.com" target="_blank" rel="noopener">InCloseMail</a></h3><p>A classic desktop email app for Microsoft 365 and Outlook.com. Your secretary reads your mail here and sends your alerts by email.</p></div>
+          <a href="https://inclosemail.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/inclosemail-icon.webp?v=4" alt="" width="77" height="77" loading="lazy" decoding="async"></a>
+          <div><h3><a href="https://inclosemail.com" target="_blank" rel="noopener">InCloseMail<span class="vh"> (opens in a new tab)</span></a></h3><p>A classic desktop email app for Microsoft 365 and Outlook.com. Your secretary reads your mail here and sends your alerts by email.</p></div>
         </div>
         <div class="app">
-          <a href="https://desktopwiki.com" target="_blank" rel="noopener"><img src="/assets/desktopwiki-icon.png?v=3" alt="DesktopWiki" width="77" height="77"></a>
-          <div><h3><a href="https://desktopwiki.com" target="_blank" rel="noopener">DesktopWiki</a></h3><p>A private organizer for your family or small team that runs on your own PC. It’s where your secretary keeps your tasks, bills and calendar, and you can open it on your phone in the Android app or any browser.</p></div>
+          <a href="https://desktopwiki.com" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="/assets/desktopwiki-icon.webp?v=4" alt="" width="77" height="77" loading="lazy" decoding="async"></a>
+          <div><h3><a href="https://desktopwiki.com" target="_blank" rel="noopener">DesktopWiki<span class="vh"> (opens in a new tab)</span></a></h3><p>A private organizer for your family or small team that runs on your own PC. It’s where your secretary keeps your tasks, bills and calendar, and you can open it on your phone in the Android app or any browser.</p></div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <p class="eyebrow">Questions</p>
+      <h2>Common questions</h2>
+      <div class="faq">
+        <details><summary>What do I need to run it?</summary><p>A Windows 10 or Windows 11 PC with InCloseMail and DesktopWiki installed. InCloseMail reads Microsoft 365 and Outlook.com mailboxes. Both apps have free versions.</p></details>
+        <details><summary>Does my email leave my PC?</summary><p>Not with plain rules or a local AI such as Ollama or LM Studio: everything stays at home. If you choose Claude Code, Codex or your own API key, the text of each email it reads goes to that AI provider. Your records keep only short facts and a link back to the message.</p></details>
+        <details><summary>Can I use it without AI?</summary><p>Yes. Rules only uses flagged mail, To Do tasks, categories and known senders, and sends nothing anywhere.</p></details>
+        <details><summary>How much does it cost?</summary><p>Nothing. PrivateSecretary is included in InCloseMail and DesktopWiki at no extra cost, with every feature on.</p></details>
+        <details><summary>What does “beta” mean?</summary><p>Every feature is in and working, and we are still polishing it with early users. Send anything you find to <a href="mailto:support@emukey.com">support@emukey.com</a>.</p></details>
+        <details><summary>How do I stop it?</summary><p>Unlink the two apps in InCloseMail under Options, then DesktopWiki.</p></details>
       </div>
     </div>
   </section>
@@ -204,23 +239,24 @@
     <div class="wrap">
       <p class="eyebrow">Get it</p>
       <h2>Already built in. Just link your two apps.</h2>
-      <p class="intro">PrivateSecretary comes free inside InCloseMail and DesktopWiki. Install both, then link them once.</p>
+      <p class="intro">PrivateSecretary comes free inside InCloseMail and DesktopWiki. Install both, then link them once. Already have one of them? Just install the other and link them.</p>
       <ol class="steps">
-        <li><h3>Install InCloseMail</h3><p>The desktop email app that reads your mail. <a href="https://inclosemail.com" target="_blank" rel="noopener">inclosemail.com</a></p></li>
-        <li><h3>Install DesktopWiki</h3><p>The private organizer that keeps your lists and calendar. <a href="https://desktopwiki.com" target="_blank" rel="noopener">desktopwiki.com</a></p></li>
+        <li><h3>Install InCloseMail</h3><p>The desktop email app that reads your mail. <a href="https://inclosemail.com/download.html?ref=privatesecretary">Download InCloseMail</a></p></li>
+        <li><h3>Install DesktopWiki</h3><p>The private organizer that keeps your lists and calendar. <a href="https://desktopwiki.com/download.html?ref=privatesecretary">Download DesktopWiki</a></p></li>
         <li><h3>Link them</h3><p>In InCloseMail, open Options, then DesktopWiki, and link it to your DesktopWiki. Your secretary starts with the next new email.</p></li>
       </ol>
       <div class="cta" style="margin-top:28px">
-        <a class="btn primary" href="https://inclosemail.com" target="_blank" rel="noopener">Get InCloseMail</a>
-        <a class="btn ghost" href="https://desktopwiki.com" target="_blank" rel="noopener">Get DesktopWiki</a>
+        <a class="btn primary" href="https://inclosemail.com/download.html?ref=privatesecretary">Get InCloseMail</a>
+        <a class="btn ghost" href="https://desktopwiki.com/download.html?ref=privatesecretary">Get DesktopWiki</a>
       </div>
+      <p class="trust">Both installers are digitally signed by EmuKey LLC. Beta means every feature is in and works, and we are still polishing it with early users; tell us what you find at <a href="mailto:support@emukey.com">support@emukey.com</a>.</p>
     </div>
   </section>
 </main>
 
 <footer class="site">
   <div class="wrap">
-    <div>© 2026 <a href="https://emukey.com" target="_blank" rel="noopener">EmuKey LLC</a>. Windows, Microsoft 365 and Outlook.com are trademarks of the Microsoft group of companies. Claude Code and Codex are trademarks of their owners.</div>
+    <div>© 2026 <a href="https://emukey.com">EmuKey LLC</a>, Wisconsin, USA &middot; <a href="mailto:support@emukey.com">support@emukey.com</a>. Windows, Microsoft 365 and Outlook.com are trademarks of the Microsoft group of companies. Claude Code and Codex are trademarks of their owners.</div>
     <nav aria-label="Footer"><a href="https://emukey.com/support">Support</a><a href="https://emukey.com/privacy">Privacy</a><a href="https://emukey.com/terms">Terms</a></nav>
   </div>
 </footer>

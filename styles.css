@@ -148,11 +148,6 @@ h3 { font-size: 1.2rem; margin: 0 0 6px; font-weight: 800; letter-spacing: -0.01
 .table-wrap { overflow-x: auto; border-radius: 16px; }
 
 /* Plans */
-.plans .card { display: flex; flex-direction: column; }
-.plans .price { font-weight: 800; font-size: 1.05rem; color: var(--tick); margin: 0 0 12px; }
-.plans ul { margin: 12px 0 0; padding-left: 20px; color: var(--muted); }
-.plans li { margin-bottom: 6px; }
-.plans .card.featured { border: 2px solid var(--featured); }
 .note { color: var(--muted); font-size: 0.95rem; margin: 20px 0 0; }
 
 /* Works with */
@@ -181,10 +176,6 @@ footer.site nav a:first-child { margin-left: 0; }
   .brand-name { display: none; }
 }
 
-/* Four plans: 4 across on wide screens, 2x2 in between, stacked on phones */
-.grid.plans { grid-template-columns: repeat(2, 1fr); }
-@media (min-width: 1040px) { .grid.plans { grid-template-columns: repeat(4, 1fr); } }
-@media (max-width: 560px) { .grid.plans { grid-template-columns: 1fr; } }
 
 /* Brain table stacks on phones */
 @media (max-width: 640px) {
@@ -213,6 +204,16 @@ footer.site nav a:first-child { margin-left: 0; }
   border: 0; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer;
 }
 .theme-switch button:hover { color: var(--ink); }
-.theme-switch button[aria-pressed="true"] { background: var(--buff); color: #111111; }
+.theme-switch button[aria-pressed="true"] { background: var(--buff); color: #111111; box-shadow: inset 0 0 0 1px #111111; }
 .theme-switch button:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .theme-switch svg { width: 18px; height: 18px; }
+
+/* Site review fixes 2026-12-11 */
+.skip-link { position: absolute; left: -9999px; top: 8px; z-index: 10; padding: 8px 14px; background: var(--btn-bg); color: var(--btn-fg); border-radius: 8px; }
+.skip-link:focus { left: 8px; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.reqs { margin: 14px 0 0; font-weight: 600; color: var(--muted); }
+.trust { margin: 18px 0 0; color: var(--muted); font-size: .95rem; }
+.faq details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+.faq summary { cursor: pointer; font-weight: 700; color: var(--ink); }
+.faq p { margin: 10px 0 0; color: var(--muted); }
